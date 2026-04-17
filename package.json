@@ -1,0 +1,14 @@
+{
+  "name": "@nodependencies/fastserve",
+  "version": "0.0.1",
+  "description": "Launch any web application in a secure and fast way!",
+  "main": "dist/lib.js",
+  "repository": "https://github.com/pedroall/fastserve",
+  "author": "pedroall <cttpedroall@gmail.com>",
+  "license": "MIT",
+  "private": false,
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}

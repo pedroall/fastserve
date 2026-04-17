@@ -1,0 +1,15 @@
+{
+    "exclude": ["./tests"],
+    "compilerOptions": {
+        "target": "esnext",
+        "strict": true,
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "forceConsistentCasingInFileNames": true,
+        "esModuleInterop": true,
+        "outDir": "./dist",
+        "rootDir": "./src",
+        "noEmitOnError": true,
+        "types": ["node"]
+    }
+}
